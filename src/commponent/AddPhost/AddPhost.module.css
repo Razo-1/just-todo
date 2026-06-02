@@ -1,0 +1,28 @@
+.control{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    align-items: center;
+}
+.control input{
+    all:unset;
+    width:300px;
+    height:30px;
+    padding-left:10px;
+    border-radius:5px;
+    border:1px solid black;
+}
+button{
+    padding:10px 30px;
+    background-color:#0092ca;
+    cursor:pointer;
+    color:white;
+    font-weight:500;
+    border:none;
+    letter-spacing:1px;
+    box-shadow: #0091ca61 0px 8px 24px;
+    border-radius:5px;
+}
+.control button:active{
+    padding:9px 29px;
+}

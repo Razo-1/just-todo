@@ -1,0 +1,10 @@
+.controlCommponent{
+    display:flex;
+    gap:10px;
+}
+.controlCommponent button{
+    width:30px;
+    padding:3px 3px;
+    height:30px;
+    box-shadow:none;
+}
